@@ -1,0 +1,1 @@
+export const theme = { background:'#F7F6FA', surface:'#FFFFFF', text:'#24222B', muted:'#777481', primary:'#6558D3', primarySoft:'#EEECFF', border:'#ECEAF2', success:'#2F8F68', danger:'#C45A62', radius:18 };
