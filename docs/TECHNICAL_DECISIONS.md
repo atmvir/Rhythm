@@ -2,8 +2,7 @@
 
 ## Direction
 
-- SDK baseline: Expo SDK 58 stable, React Native 0.88.1, and React 19.3.0. SDK 59 was in beta at project initialization and is not selected for the initial production baseline.
-
+- SDK baseline: Expo SDK 58 stable, React Native 0.88.2, and React 19.3.0. SDK 59 was in beta at project initialization and is not selected for the initial production baseline.
 - Primary client: Android.
 - Language: JavaScript (ES modules); do not introduce TypeScript unless explicitly reconsidered.
 - Candidate app platform: React Native with Expo, using the currently supported stable SDK at implementation time.
