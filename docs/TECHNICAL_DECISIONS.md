@@ -9,8 +9,9 @@
 - Navigation: Expo Router.
 - Local database: SQLite through the Expo-supported SQLite package.
 - Notifications and file access: Expo-supported native modules, after verifying current SDK compatibility.
+- Native Worklets: pin `react-native-worklets` to the Expo SDK 58 bundled version `0.13.3`; do not allow npm to auto-resolve a newer optional peer version.
 - Tests: Jest plus React Native Testing Library; add integration tests around persistence and domain logic.
-- CI: GitHub Actions for install, lint, tests, Expo diagnostics, and Android build.
+- CI: GitHub Actions for install, dependency-tree verification, lint, tests, Expo diagnostics, and Android build.
 
 ## Architecture boundaries
 - `src/features/<feature>`: feature UI and feature-specific application logic.
@@ -35,4 +36,4 @@
 - Handle denied notification permissions without breaking tasks or timer use.
 
 ## Dependency policy
-Do not guess package versions. Select versions compatible with the chosen stable Expo SDK, commit the lockfile, and run Expo diagnostics before implementation is considered ready.
+Do not guess package versions. Select versions compatible with the chosen stable Expo SDK, commit the lockfile, and run dependency-tree verification plus Expo diagnostics before implementation is considered ready.
