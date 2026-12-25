@@ -1,5 +1,11 @@
 # Rhythm — Testing and Verification Plan
 
+## Current verification status
+
+- Source files and workflow definitions have been committed.
+- No local dependency installation, Expo diagnostics, Android build, automated test run, or physical-device verification has been completed in this environment.
+- The first GitHub Actions run must be inspected before treating the scaffold as build-verified.
+
 ## Automated checks
 - Clean dependency install from the committed lockfile.
 - Lint and formatting checks.
