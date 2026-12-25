@@ -2,12 +2,14 @@
 
 ## Current verification status
 
-- Source files and workflow definitions have been committed.
-- No local dependency installation, Expo diagnostics, Android build, automated test run, or physical-device verification has been completed in this environment.
-- The first GitHub Actions run must be inspected before treating the scaffold as build-verified.
+- The Android workflow now performs install, native dependency-tree inspection, Expo diagnostics, prebuild, and release APK compilation.
+- A previous Android build reached native C++ compilation but failed because the installed Worklets C++ API required a version define not supplied by the SDK 58 native module. The app now pins `react-native-worklets@0.13.3`, matching the Expo SDK 58 bundled dependency, and CI prints the resolved Worklets/Expo Modules Core versions before building.
+- The corrected build has not yet been confirmed successful.
+- No physical Android device verification or automated app test suite has been completed.
 
 ## Automated checks
-- Clean dependency install from the committed lockfile.
+- Clean dependency install with a reproducible committed lockfile.
+- Native dependency-tree verification (`npm ls react-native-worklets expo-modules-core`).
 - Lint and formatting checks.
 - Expo project diagnostics.
 - Unit tests for domain rules, date handling, recurrence, timer state, and import validation.
