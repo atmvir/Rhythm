@@ -24,6 +24,8 @@ jobs:
           java-version: '17'
       - name: Install dependencies
         run: npm install
+      - name: Verify native dependency resolution
+        run: npm ls react-native-worklets expo-modules-core
       - name: Expo diagnostics
         run: npx expo-doctor
       - name: Generate Android project
