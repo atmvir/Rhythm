@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Rhythm",
+    "slug": "rhythm",
+    "scheme": "rhythm",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#6C63FF"
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.atmvir.rhythm",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
