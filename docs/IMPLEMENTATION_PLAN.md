@@ -1,9 +1,16 @@
 # Rhythm — Implementation Roadmap
 
+## Progress snapshot (2026-12-25)
+- Repository documentation and initial JavaScript/Expo app scaffold are committed.
+- Initial Today, task-list, focus-timer, and settings screens are committed.
+- SQLite task and focus-state tables are implemented in source.
+- Android APK and tagged-release GitHub Actions workflows are committed; their first successful run is not yet verified.
+- No APK or GitHub Release has been verified yet.
+
 ## Phase 0 — Repository foundation
 - [x] Initialize repository documentation.
-- [ ] Add app scaffold and package scripts.
-- [ ] Configure linting, formatting, and CI.
+- [x] Add app scaffold and package scripts.
+- [ ] Configure linting and formatting; CI workflow is committed but awaits a verified run.
 - [ ] Add architecture and contribution notes.
 
 ## Phase 1 — App shell
